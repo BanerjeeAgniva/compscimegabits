@@ -1,0 +1,16 @@
+The course structure for us was extremely logical. Be sure to revise CP as you would be
+needing concepts from the entire course here. You can refer to your CP
+slides or any online C reference. Though personally, I like the way they were covered in
+CP. Attend the lectures, read the slides. Its not a difficult course, which makes it highly
+competitive to get a good grade.
+Many online resources are available including GFG and YT, Abdul Bari sir is good or Jenny's
+lectures. Good understanding and some logic is sufficient to excel.
+Imp Note: This course is not sufficient for placements/SI.
+
+Rohan Bhaiya Advice -
+The labs are high effort but do wonders for your understanding, and I recommend you
+to attempt them sincerely. Try to do them after you have gone through the relevant
+concepts from the slides and/or CLRS. While not the textbook for the course, I
+most other people) used CLRS for its clarity, and it is a global standard for data
+structures. You can’t go wrong with it. For most of the course, the slides along with
+CLRS are a good enough source, which was what I personally used.
